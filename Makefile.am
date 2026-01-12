@@ -209,6 +209,15 @@ if BUILD_WINDOWS
 musig_example_LDFLAGS += -lbcrypt
 endif
 TESTS += musig_example
+noinst_PROGRAMS += musig_nested_example
+musig_nested_example_SOURCES = examples/musig_nested.c
+musig_nested_example_CPPFLAGS = -I$(top_srcdir)/include -DSECP256K1_STATIC
+musig_nested_example_LDADD = libsecp256k1.la
+musig_nested_example_LDFLAGS = -static
+if BUILD_WINDOWS
+musig_nested_example_LDFLAGS += -lbcrypt
+endif
+TESTS += musig_nested_example
 endif
 endif
 

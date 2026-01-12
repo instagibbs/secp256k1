@@ -8,5 +8,6 @@
 
 #include "keyagg_impl.h"
 #include "session_impl.h"
+#include "nested_impl.h"
 
 #endif

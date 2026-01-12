@@ -23,6 +23,7 @@
 #include "../../unit_test.h"
 
 #include "vectors.h"
+#include "nested_tests_impl.h"
 
 static int create_keypair_and_pk(secp256k1_keypair *keypair, secp256k1_pubkey *pk, const unsigned char *sk) {
     int ret;
@@ -1154,6 +1155,7 @@ static const struct tf_test_entry tests_musig[] = {
     CASE1(musig_test_vectors_tweak),
     CASE1(musig_test_vectors_sigagg),
     CASE1(musig_test_static_nonce_gen_counter),
+    CASE1(run_nested_musig_tests),
 };
 
 #endif
